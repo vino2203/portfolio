@@ -146,7 +146,7 @@ footer p{color:var(--muted);max-width:40rem}
       <p class="thesis">I build GenAI apps and automations: RAG systems, AI agents and n8n workflows. Before this I spent 8+ years in software, mostly in fintech, so I know how to take something from requirements to a working product.</p>
       <p class="seeking">I'm looking for AI Engineer or AI implementation roles, in Chennai or Bengaluru. Fintech companies are a good fit too.</p>
       <div class="facts">
-        <span><b>6</b> AI projects</span>
+        <span><b>7</b> AI projects</span>
         <span><b>RAG · agents · n8n</b></span>
         <span><b>8+</b> years in software</span>
       </div>
@@ -217,6 +217,22 @@ footer p{color:var(--muted);max-width:40rem}
   </article>
 
   <div class="cards">
+    <article class="card wide">
+      <span class="label">Multi-agent system</span>
+      <h3>AI agents that read, test and explain business workflows</h3>
+      <p class="status">NEW · PRIVATE REPO, WALKTHROUGH ON REQUEST</p>
+      <div class="body">
+        <div style="display:grid;gap:.75rem">
+          <p>A lot of business apps are built in visual workflow builders, so the real logic sits inside screens and config, not code. That makes it slow to document and hard to test. I built a small team of agents for this. One reads the workflow and saves it as plain YAML files. One writes the test scenarios. One builds test data from real test-user rows. One runs the workflow in a real browser and checks the backend. And Hermes answers questions about the workflow and writes BRDs, plans and risk lists.</p>
+          <div class="mini-flow" role="img" aria-label="Reader agent, then knowledge base files, then scenario agent and test data agent, then run engine, then Hermes the analyst agent"><span>Reader</span>→<span>YAML knowledge base</span>→<span>Scenarios + test data</span>→<span>Run in real browser</span>→<span>Hermes</span></div>
+        </div>
+        <div style="display:grid;gap:.75rem;align-content:start">
+          <p class="why">Each agent gets narrow permissions, never makes up a value, and asks before changing anything. Hermes runs in a macOS sandbox, sees one workflow at a time, and logs every change so it can be undone.</p>
+          <p class="why">Thousands of test scenarios can come from one workflow. Runs and reads save progress, so a stopped run picks up from the same screen.</p>
+        </div>
+      </div>
+      <div class="stack"><span>Claude Code</span><span>Hermes Agent</span><span>Playwright</span><span>Python</span><span>FastAPI</span><span>Chrome extension</span><span>YAML</span></div>
+    </article>
     <article class="card wide">
       <span class="label">Personal AI agent</span>
       <h3>Telegram bot that runs Claude on my Mac</h3>
